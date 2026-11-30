@@ -1,7 +1,7 @@
 <a href="https://portofolio-akmalfauzan.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="banner-light.svg" width="100%" alt="Akmal Fauzan, Data Scientist in Yogyakarta, Indonesia">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="100%" alt="Akmal Fauzan, Data Scientist in Yogyakarta, Indonesia">
   </picture>
 </a>
 
@@ -38,6 +38,13 @@ Forecasts 30,000 retail transactions and maps sales by region. Bagging beat SGD 
 ### [DestinAsyik recommender](https://github.com/AFreborn22/recomDestination)
 Bangkit capstone: recommends among 437 Indonesian destinations with content and collaborative filtering.
 `TensorFlow` `GCP`
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AFreborn22/AFreborn22/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/AFreborn22/AFreborn22/output/snake-light.svg" width="100%" alt="Snake eating my GitHub contribution graph">
+</picture>
 
 ## Tools I use
 
