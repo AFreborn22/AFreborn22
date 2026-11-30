@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-label="Akmal Fauzan, Data Scientist">
+<rect width="1280" height="380" rx="28" fill="#EEF2EE"/>
+<circle cx="1110" cy="440" r="240" fill="#DCEADF"/>
+<g transform="translate(985 62) scale(0.104)">
+<polygon fill="#2E6A4E" points="1318,0 2338,0 2161,397 1448,396"/>
+<polygon fill="#E3B23C" points="790,2 1211,0 1568,1112 1246,1361 1003,615 566,1980 2117,861 2232,1220 482,2490 0,2480"/>
+<polygon fill="#2E6A4E" points="1428,1885 1714,1673 2010,2595 1607,2598"/>
+</g>
+<text x="64" y="92" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#2E6A4E">Data Scientist · Yogyakarta, Indonesia</text>
+<text x="60" y="186" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-3" fill="#13241D">Akmal Fauzan</text>
+<text x="64" y="232" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="22" fill="#4A5B53">Models that hold up outside the notebook: NLP, computer vision, forecasting.</text>
+
+<rect x="64" y="262" width="236" height="50" rx="25" fill="#FFFFFF"/><text x="86" y="294" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#13241D">466K<tspan font-weight="400" fill="#4A5B53" dx="8">loans modeled</tspan></text><rect x="312.0" y="262" width="270" height="50" rx="25" fill="#FFFFFF"/><text x="334.0" y="294" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#13241D">AUC 0.85<tspan font-weight="400" fill="#4A5B53" dx="8">credit risk</tspan></text><rect x="594.0" y="262" width="256" height="50" rx="25" fill="#FFFFFF"/><text x="616.0" y="294" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#13241D">R² 0.95<tspan font-weight="400" fill="#4A5B53" dx="8">forecasting</tspan></text>
+</svg>
