@@ -1,7 +1,7 @@
 <a href="https://portofolio-akmalfauzan.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Akmal Fauzan, Data Scientist in Yogyakarta, Indonesia">
+    <img src="banner-light.svg" width="100%" alt="Akmal Fauzan, Data Scientist in Yogyakarta, Indonesia">
   </picture>
 </a>
 
