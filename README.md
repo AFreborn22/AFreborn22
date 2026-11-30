@@ -6,8 +6,8 @@
 </a>
 
 <p>
-  <a href="https://portofolio-akmalfauzan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2E6A4E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/akmalfauzan2"><img src="https://img.shields.io/badge/LinkedIn-2E6A4E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://portofolio-akmalfauzan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2E6A4E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMzM4IDI2MDAiPjxwb2x5Z29uIGZpbGw9IiNDRkUzRDUiIHBvaW50cz0iMTMxOCwwIDIzMzgsMCAyMTYxLDM5NyAxNDQ4LDM5NiIvPjxwb2x5Z29uIGZpbGw9IiNFM0IyM0MiIHBvaW50cz0iNzkwLDIgMTIxMSwwIDE1NjgsMTExMiAxMjQ2LDEzNjEgMTAwMyw2MTUgNTY2LDE5ODAgMjExNyw4NjEgMjIzMiwxMjIwIDQ4MiwyNDkwIDAsMjQ4MCIvPjxwb2x5Z29uIGZpbGw9IiNDRkUzRDUiIHBvaW50cz0iMTQyOCwxODg1IDE3MTQsMTY3MyAyMDEwLDI1OTUgMTYwNywyNTk4Ii8%2BPC9zdmc%2B" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/akmalfauzan2"><img src="https://img.shields.io/badge/LinkedIn-2E6A4E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMyIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjMiIHk9IjguNiIgd2lkdGg9IjQiIGhlaWdodD0iMTIuNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik05LjYgOC42aDMuOHYxLjhjLjYtMS4xIDItMi4xIDQuMS0yLjEgNC4xIDAgNC45IDIuNyA0LjkgNi4yVjIxaC00di01LjdjMC0xLjQgMC0zLjEtMS45LTMuMXMtMi4yIDEuNS0yLjIgM1YyMUg5LjZ6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
   <a href="mailto:aafauzan52@gmail.com"><img src="https://img.shields.io/badge/aafauzan52@gmail.com-E3B23C?style=for-the-badge&logo=gmail&logoColor=13241D" alt="Email aafauzan52@gmail.com"></a>
 </p>
 
