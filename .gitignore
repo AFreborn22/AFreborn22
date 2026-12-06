@@ -1,0 +1,4 @@
+# Local agent skills (installed via npx skills)
+.agents/
+.claude/
+skills-lock.json
